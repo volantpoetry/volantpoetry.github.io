@@ -5,91 +5,91 @@
 
   <url>
     <loc>https://volantpoetry.vercel.app</loc>
-    <lastmod>2026-12-02T23:44:57.315Z</lastmod>
+    <lastmod>2026-12-04T02:47:49.396Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
 
   <url>
     <loc>https://volantpoetry.vercel.app/poems.html</loc>
-    <lastmod>2026-12-02T23:44:57.318Z</lastmod>
+    <lastmod>2026-12-04T02:47:49.399Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
 
   <url>
     <loc>https://volantpoetry.vercel.app/poem.html</loc>
-    <lastmod>2026-12-02T23:44:57.318Z</lastmod>
+    <lastmod>2026-12-04T02:47:49.398Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
 
   <url>
     <loc>https://volantpoetry.vercel.app/submitpoems.html</loc>
-    <lastmod>2026-12-02T23:44:57.340Z</lastmod>
+    <lastmod>2026-12-04T02:47:49.422Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
 
   <url>
     <loc>https://volantpoetry.vercel.app/submission-guidelines.html</loc>
-    <lastmod>2026-12-02T23:44:57.339Z</lastmod>
+    <lastmod>2026-12-04T02:47:49.422Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
 
   <url>
     <loc>https://volantpoetry.vercel.app/all-categories.html</loc>
-    <lastmod>2026-12-02T23:44:57.222Z</lastmod>
+    <lastmod>2026-12-04T02:47:49.280Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
 
   <url>
     <loc>https://volantpoetry.vercel.app/poem-of-the-week.html</loc>
-    <lastmod>2026-12-02T23:44:57.318Z</lastmod>
+    <lastmod>2026-12-04T02:47:49.398Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
 
   <url>
     <loc>https://volantpoetry.vercel.app/quote-of-the-week.html</loc>
-    <lastmod>2026-12-02T23:44:57.318Z</lastmod>
+    <lastmod>2026-12-04T02:47:49.399Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
 
   <url>
     <loc>https://volantpoetry.vercel.app/shared/about.html</loc>
-    <lastmod>2026-12-02T23:44:57.321Z</lastmod>
+    <lastmod>2026-12-04T02:47:49.401Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
 
   <url>
     <loc>https://volantpoetry.vercel.app/shared/contact.html</loc>
-    <lastmod>2026-12-02T23:44:57.321Z</lastmod>
+    <lastmod>2026-12-04T02:47:49.401Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
 
   <url>
     <loc>https://volantpoetry.vercel.app/shared/terms.html</loc>
-    <lastmod>2026-12-02T23:44:57.321Z</lastmod>
+    <lastmod>2026-12-04T02:47:49.401Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
 
   <url>
     <loc>https://volantpoetry.vercel.app/shared/privacy.html</loc>
-    <lastmod>2026-12-02T23:44:57.321Z</lastmod>
+    <lastmod>2026-12-04T02:47:49.401Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
 
   <url>
     <loc>https://volantpoetry.vercel.app/personal/</loc>
-    <lastmod>2026-12-02T23:44:57.317Z</lastmod>
+    <lastmod>2026-12-04T02:47:49.398Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
@@ -251,6 +251,13 @@
   <url>
     <loc>https://volantpoetry.vercel.app/poem.html?collection=recentPoems&amp;slug=the-fears-i-sigh</loc>
     <lastmod>2025-11-25T22:54:49.125Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://volantpoetry.vercel.app/poem.html?collection=recentPoems&amp;slug=sought-for-life</loc>
+    <lastmod>2026-12-03T12:50:05.570Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
